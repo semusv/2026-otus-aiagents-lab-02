@@ -1,0 +1,22 @@
+{
+  "type": "function",
+  "function": {
+    "name": "write_file",
+    "description": "Создать или полностью перезаписать текстовый файл в рабочей папке.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Относительный путь внутри рабочей папки, например hello.py или pkg/mod.py."
+        },
+        "content": {
+          "type": "string",
+          "description": "Полное содержимое файла. Файл перезаписывается целиком, дописывания нет."
+        }
+      },
+      "required": ["path", "content"],
+      "additionalProperties": false
+    }
+  }
+}
